@@ -1,1 +1,1 @@
-Welcome to the umap wiki!
+Welcome to the UMAP wiki! We hope you will find a lot of useful information helping you to jump into UMAP and it's development
