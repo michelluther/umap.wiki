@@ -21,8 +21,14 @@ _Details of the installation_
 First download the zip file containing the UMAP nugget. Extract it to somewhere (e.g. c:\umap). The file contains two things, the umap nugget and a text file with the simple transformation.
 
 Next logon to your SAP system and call transaction SE80. create a new package of type development package name it e.g. zumap.
-Go to 
 
+Call transaction SE38 and start up SAPLink. Import the file nugg_umap.nugg, in case of errors you are probably missing some plugins please download and install them(see top of page). Go back to SE80.
+
+in your package containing the UMAP files create an transformation of type (s)imple transformation and name it **ZUMAP_FILE_PARSER**!! The name is important! Open the transformation in edit mode and copy&paste the contents of the file zumap_file_parser.txt to your transformation. Save and activate it.
+
+Next Activate your DDIC objects (structures and table types).
+
+Now activate the rest of the package like classes and the report. Now your SAP system is prepared to import UMAP generated files. 
 
 
 
