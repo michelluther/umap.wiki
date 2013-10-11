@@ -10,7 +10,7 @@ Overview of installation steps:
 1. Download the zip file containing the UMAP nugget and extract it to some folder
 2. Create a development package in your SAP system (e.g. zumap)
 3. Start SAPLink and import the nugget into your created package
-4. Create a transformation called ZUMAP_FILE_PARSER and activate it
+4. Create a transformation called ZUMAP_FILE_PARSER and copy the contents of the file ZUMAP_FILE_PARSER.txt to it and activate it
 5. Activate your DDIC objects first (structures and table types)
 6. Activate the rest of the objects (classes and reports)
 7. Install the eclipse plugin for UMAP via the update site 
