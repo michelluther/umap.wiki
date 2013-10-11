@@ -16,8 +16,12 @@ Overview of installation steps:
 7. Install the eclipse plugin for UMAP via the update site 
 8. Draw an UML generate your code, import it and feel good ;)
 
-Details of the installation
+_Details of the installation_
+
 First download the zip file containing the UMAP nugget. Extract it to somewhere (e.g. c:\umap). The file contains two things, the umap nugget and a text file with the simple transformation.
+
+Next logon to your SAP system and call transaction SE80. create a new package of type development package name it e.g. zumap.
+Go to 
 
 
 
