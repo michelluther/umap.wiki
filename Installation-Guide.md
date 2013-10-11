@@ -4,6 +4,8 @@ This section will help you getting your system up and running. First let's discu
 
 Due to no other possibilities we use SAPlink as a plattform to install the backend component so please make sure your system has an actual version of https://sap.assembla.com/spaces/saplink[SAPLink]. You need the https://sap.assembla.com/spaces/saplink-plugins[plugins] for tables, data elements and message classes as well.
 
+[google](http://www.google.de)
+
 Overview of installation steps:
 
 1. Download the zip file containing the UMAP nugget and extract it to some folder
