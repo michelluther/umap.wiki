@@ -28,7 +28,8 @@ in your package containing the UMAP files create an transformation of type (s)im
 
 Next Activate your DDIC objects (structures and table types).
 
-Now activate the rest of the package like classes and the report. Now your SAP system is prepared to import UMAP generated files. 
+Now activate the rest of the package, like classes and the report. Now your SAP system is prepared to import UMAP generated files.
+
 
 
 
