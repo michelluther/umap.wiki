@@ -1,4 +1,3 @@
-Installation of UMAP.
-
+*Installation of UMAP*
 This section will help you getting your system up and running. 
 
