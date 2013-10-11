@@ -1,0 +1,1 @@
+The purpose for the UMAP Project is to provide ABAP Developers the means and tools for an better workflow. Since it is nearly in all other languages possible to generate source code out of an UML model we felt that this was urgently needed for ABAP as well. UML provides a good way of communicating in a project even more so when different project roles are involved.
