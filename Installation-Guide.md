@@ -31,6 +31,13 @@ Next Activate your DDIC objects (structures and table types).
 Now activate the rest of the package, like classes and the report. Now your SAP system is prepared to import UMAP generated files.
 
 Download and install and actual version of [eclipse](http://www.eclipse.org/downloads/). 
+Under Help->Install New Software click "Add" and enter:
+Name: Umap
+Location: http://xyz
+
+press ok and proceed with the installation.
+
+Now you are ready to use UMAP :) 
 
 
 
