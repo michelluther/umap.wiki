@@ -2,5 +2,5 @@ Welcome to the UMAP wiki! We hope you will find a lot of useful information help
 
 
 ## Contents
-1. Purpose
+1. [Purpose](wiki/Purpose)
 2. [Installation Guide](wiki/Installation-Guide)
