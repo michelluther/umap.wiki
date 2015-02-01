@@ -33,7 +33,7 @@ Now activate the rest of the package, like classes and the report. Now your SAP 
 Download and install and actual version of [eclipse](http://www.eclipse.org/downloads/). 
 Under Help->Install New Software click "Add" and enter:
 Name: Umap
-Location: http://xyz
+Location: http://www.uml2abap.org/eclipse_plugin/
 
 press ok and proceed with the installation.
 
